@@ -1,0 +1,8 @@
+{
+  "name": "maat-factory-sandbox",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
